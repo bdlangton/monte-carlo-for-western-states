@@ -1,10 +1,10 @@
 # Monte Carlo simulation for the Western States 100
 
-See my [Hardrock simulation
-here](https://github.com/bdlangton/monte-carlo-for-hardrock).
+Run simulations to calculate your odds of getting into the lottery. See my
+[Hardrock](https://github.com/bdlangton/monte-carlo-for-hardrock) and
+[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome) simulations.
 
-Run simulations to calculate your odds of getting into the lottery. This is the
-same method used by Western States
+This is the same method used by Western States
 [themselves](https://www.wser.org/2022/12/02/2023-lottery-statistics/) but with
 this you can run the odds before Western States officially publishes the
 results.
@@ -22,20 +22,20 @@ in the odds. Western States includes the waitlist in the odds that they
 calculate. Then it will output the average number of people selected per
 category as well as the odds for each category.
 
-```
+```ruby
 ruby main.rb
 ```
 
 To skip the prompts you can provide some or all of the parameters: year,
 simulations, and waitlist (y/n).
 
-```
+```ruby
 ruby main.rb 2026 1000 y
 ```
 
 You could also start up `irb` and run it that way:
 
-```
+```ruby
 load 'monte_carlo.rb'
 mc = MonteCarlo.new(<year>, <num-of-simulations>, <include-waitlist-boolean>)
 mc.run_simulations
