@@ -1,8 +1,10 @@
 # Monte Carlo simulation for the Western States 100
 
 Run simulations to calculate your odds of getting into the lottery. See my
-[Hardrock](https://github.com/bdlangton/monte-carlo-for-hardrock) and
-[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome) simulations.
+[Hardrock](https://github.com/bdlangton/monte-carlo-for-hardrock),
+[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome),
+[Bear](https://github.com/bdlangton/monte-carlo-for-bear) and
+[Crazy Mtn](https://github.com/bdlangton/monte-carlo-for-crazy-mtn) simulations.
 
 This is the same method used by Western States
 [themselves](https://www.wser.org/2022/12/02/2023-lottery-statistics/) but with
